@@ -1,0 +1,43 @@
+name: Monitor horario de forks y PRs
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+jobs:
+  check-forks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Inspeccionar forks y actualizar issue de seguimiento
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/check_forks.py \
+            --repo "${{ github.repository }}" \
+            --md-out status.md \
+            --json-out status.json \
+            --update-issue
+          cat status.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Subir snapshot status.json
+        uses: actions/upload-artifact@v4
+        with:
+          name: fork-status-snapshot
+          path: |
+            status.json
+            status.md
+          retention-days: 7

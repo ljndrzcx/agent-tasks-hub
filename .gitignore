@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+dist/
+build/
+target/
+.env
+.env.*
+*.gguf
+*.safetensors
+*.onnx
+.DS_Store
+status.json
