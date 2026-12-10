@@ -24,6 +24,7 @@ Repositorio público de **trabajos técnicos autocontenidos** diseñados para qu
 | `03` | Offline Document RAG & Citador | Python 3 | Media-Alta | [`tasks/03-offline-doc-rag`](./tasks/03-offline-doc-rag/SPEC.md) |
 | `04` | Nix Flake Security & Port Auditor | Nix / Python / Rust | Media | [`tasks/04-nix-flake-validator`](./tasks/04-nix-flake-validator/SPEC.md) |
 | `05` | Fork Progress Dashboard Generator | HTML/JS / Python | Baja-Media | [`tasks/05-fork-evaluator-dashboard`](./tasks/05-fork-evaluator-dashboard/SPEC.md) |
+| `06` | Audit Accounting Workbench (App offline para contadores auditores) | Python / TS / HTML+JS | Alta | [`tasks/06-audit-accounting-workbench`](./tasks/06-audit-accounting-workbench/SPEC.md) |
 
 ## Seguimiento automático cada hora
 

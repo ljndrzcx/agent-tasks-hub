@@ -1,0 +1,21 @@
+entry_id,date,account_code,account_name,description,debit,credit,reference
+JE-0001,2026-11-02,1101,Cash and Bank,Customer invoice collection #101,1500.50,0.00,INV-101
+JE-0001,2026-11-02,1201,Accounts Receivable,Customer invoice collection #101,0.00,1500.50,INV-101
+JE-0002,2026-11-03,5101,Office Supplies,Stationery purchase,245.75,0.00,PO-201
+JE-0002,2026-11-03,1101,Cash and Bank,Stationery purchase,0.00,245.75,PO-201
+JE-0003,2026-11-04,5201,Cloud Infrastructure,Batch payment part A,400.00,0.00,BATCH-01A
+JE-0003,2026-11-04,1101,Cash and Bank,Batch payment part A,0.00,400.00,BATCH-01A
+JE-0004,2026-11-04,5201,Cloud Infrastructure,Batch payment part B,600.00,0.00,BATCH-01B
+JE-0004,2026-11-04,1101,Cash and Bank,Batch payment part B,0.00,600.00,BATCH-01B
+JE-0005,2026-11-05,5301,Consulting Fees,Unbalanced manual adjustment,1250.00,0.00,ADJ-05
+JE-0005,2026-11-05,2101,Accounts Payable,Unbalanced manual adjustment,0.00,1200.00,ADJ-05
+JE-0007,2026-11-06,5401,Travel Expense,Flight booking reimbursement,820.40,0.00,TRV-07
+JE-0007,2026-11-06,1101,Cash and Bank,Flight booking reimbursement,0.00,820.40,TRV-07
+JE-0008,2026-11-08,5301,Consulting Fees,Weekend urgent advisory fee,3000.00,0.00,WKND-08
+JE-0008,2026-11-08,2101,Accounts Payable,Weekend urgent advisory fee,0.00,3000.00,WKND-08
+JE-0009,2026-11-06,5401,Travel Expense,Flight booking reimbursement duplicate,820.40,0.00,TRV-07-DUP
+JE-0009,2026-11-06,1101,Cash and Bank,Flight booking reimbursement duplicate,0.00,820.40,TRV-07-DUP
+JE-0010,2026-11-10,5501,Equipment Maintenance,Maintenance contract below approval cap,9950.00,0.00,MNT-10
+JE-0010,2026-11-10,1101,Cash and Bank,Maintenance contract below approval cap,0.00,9950.00,MNT-10
+JE-0011,2026-11-12,1101,Cash and Bank,Check in transit from client #109,2150.00,0.00,CHK-109
+JE-0011,2026-11-12,1201,Accounts Receivable,Check in transit from client #109,0.00,2150.00,CHK-109
