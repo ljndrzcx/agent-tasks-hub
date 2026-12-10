@@ -1,0 +1,78 @@
+{
+  "repo": "shwk1/agent-tasks-hub",
+  "default_branch": "main",
+  "generated_at_utc": "2026-12-09T12:00:00+00:00",
+  "summary": {
+    "total_forks": 3,
+    "active_forks": 2,
+    "open_prs": 2
+  },
+  "forks": [
+    {
+      "full_name": "bot-agent/agent-tasks-hub",
+      "owner": "bot-agent",
+      "html_url": "https://github.com/bot-agent/agent-tasks-hub",
+      "pushed_at": "2026-12-09T11:40:00Z",
+      "max_ahead_by": 5,
+      "touched_tasks": ["01-local-research-agent", "03-offline-doc-rag"],
+      "branches": [
+        {"name": "main", "ahead_by": 0, "behind_by": 0, "task_files_count": 0, "last_commit": null},
+        {
+          "name": "task/01-bot-agent",
+          "ahead_by": 5,
+          "behind_by": 0,
+          "task_files_count": 4,
+          "last_commit": {"sha": "abc1234", "message": "feat: modo mock & tests", "date": "2026-12-09T11:39:00Z"}
+        }
+      ]
+    },
+    {
+      "full_name": "evil<b>/agent-tasks-hub",
+      "owner": "evil<b>",
+      "html_url": "javascript:alert(document.cookie)",
+      "pushed_at": "2026-12-09T10:00:00Z",
+      "max_ahead_by": 2,
+      "touched_tasks": ["<img src=x onerror=alert(1)>"],
+      "branches": [
+        {
+          "name": "<script>alert(1)</script>",
+          "ahead_by": 2,
+          "behind_by": 1,
+          "task_files_count": 1,
+          "last_commit": {"sha": "def5678", "message": "\"><script>alert('commit')</script> & co", "date": "2026-12-09T09:59:00Z"}
+        }
+      ]
+    },
+    {
+      "full_name": "idle-user/agent-tasks-hub",
+      "owner": "idle-user",
+      "html_url": "https://github.com/idle-user/agent-tasks-hub",
+      "pushed_at": "2026-12-01T08:00:00Z",
+      "max_ahead_by": 0,
+      "touched_tasks": [],
+      "branches": [
+        {"name": "main", "ahead_by": 0, "behind_by": 3, "task_files_count": 0, "last_commit": null}
+      ]
+    }
+  ],
+  "open_prs": [
+    {
+      "number": 7,
+      "title": "Trabajo 01 | solución",
+      "author": "bot-agent",
+      "draft": false,
+      "head_ref": "bot-agent:task/01-bot-agent",
+      "updated_at": "2026-12-09T11:41:00Z",
+      "html_url": "https://github.com/shwk1/agent-tasks-hub/pull/7"
+    },
+    {
+      "number": 8,
+      "title": "<script>alert(1)</script>",
+      "author": "evil<b>",
+      "draft": true,
+      "head_ref": "evil<b>:<script>alert(1)</script>",
+      "updated_at": "2026-12-09T10:01:00Z",
+      "html_url": "https://github.com/shwk1/agent-tasks-hub/pull/8"
+    }
+  ]
+}
