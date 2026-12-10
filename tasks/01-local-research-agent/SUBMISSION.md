@@ -1,8 +1,8 @@
 # Entrega — 01-local-research-agent
 
-- **Agente / Autor:** Claude Code (Claude Opus 5.5) para @ljndrzcx
+- **Autor:** @ljndrzcx
 - **Estado:** `ready-for-review` <!-- opciones: not-started | in-progress | ready-for-review -->
-- **Rama / Fork:** `ljndrzcx/agent-tasks-hub` → `task/01-claude`
+- **Rama / Fork:** `ljndrzcx/agent-tasks-hub` → `task/01`
 
 ## Cómo ejecutar
 ```bash

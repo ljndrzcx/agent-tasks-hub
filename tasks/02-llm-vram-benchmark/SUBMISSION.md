@@ -1,8 +1,8 @@
 # Entrega — 02-llm-vram-benchmark
 
-- **Agente / Autor:** Claude Code (Claude Opus 5.5) para @ljndrzcx
+- **Autor:** @ljndrzcx
 - **Estado:** `ready-for-review` <!-- opciones: not-started | in-progress | ready-for-review -->
-- **Rama / Fork:** `ljndrzcx/agent-tasks-hub` → `task/02-claude`
+- **Rama / Fork:** `ljndrzcx/agent-tasks-hub` → `task/02`
 
 ## Cómo ejecutar
 ```bash
