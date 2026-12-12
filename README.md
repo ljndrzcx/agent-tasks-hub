@@ -26,6 +26,7 @@ Repositorio público de **trabajos técnicos autocontenidos** diseñados para qu
 | `05` | Fork Progress Dashboard Generator | HTML/JS / Python | Baja-Media | [`tasks/05-fork-evaluator-dashboard`](./tasks/05-fork-evaluator-dashboard/SPEC.md) |
 | `06` | Audit Accounting Workbench (App offline para contadores auditores) | Python / TS / HTML+JS | Alta | [`tasks/06-audit-accounting-workbench`](./tasks/06-audit-accounting-workbench/SPEC.md) |
 | `07` | HolyC Register VM, 2-Pass Assembler & Mark-and-Sweep GC | HolyC (`.HC`) | Muy Alta | [`tasks/07-holyc-register-vm`](./tasks/07-holyc-register-vm/SPEC.md) |
+| `08` | Auditoría de funcionamiento de `shwk1/kabe98` | Python / Nix / PySide6 | Media-Alta | [`tasks/08-kabe98-review`](./tasks/08-kabe98-review/SPEC.md) |
 
 ## Seguimiento automático cada hora
 
